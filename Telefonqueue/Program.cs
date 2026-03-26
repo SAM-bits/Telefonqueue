@@ -14,11 +14,13 @@ namespace Telefonqueue
             Clinic clinic = new Clinic();
 
 
-            /*Her bruger jeg en while statement som gøre at jeg kan have op til 5 patienter af gange
+            /*Her bruger jeg en for statement som gøre at jeg kan have op til 5 patienter af gange
              og når de 5 patienter er opnået kan ryger den videre til kø statment , her skriver jeg i min for at 
-            at int i = 0 så fra 0 til op til 5 patienter det er nået frem så skal han videre til kø statment */
+            at int i = 0 så fra 0 til op til 5 patienter det er nået frem så skal han videre til kø statment , uden for s
+            statment vil du kun kunne indtaste 1 værdi af navn og hvad man fejler men med en for statment kan man indtaste op til 5 
+            eller det ønksede antal gange . */
             for (int i = 0; i < 5; i++)
-            {
+                  {
                 Console.WriteLine($"hvad er dit navn ? ");
                 string name = Console.ReadLine();
 
